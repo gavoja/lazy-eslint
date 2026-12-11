@@ -29,10 +29,10 @@
     "@eslint/js": "^10.0.1",
     "@humanwhocodes/gitignore-to-minimatch": "^1.0.2",
     "eslint-plugin-jsonc": "^3.4.2",
-    "eslint-plugin-n": "^18.4.1",
+    "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-promise": "^7.3.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
-    "globals": "^17.13.0"
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.15.0"
   },
   "overrides": {
     "get-uri": {
@@ -42,11 +42,11 @@
     "undici": "^8.12.3"
   },
   "peerDependencies": {
-    "eslint": "^10.13.0"
+    "eslint": "^10.16.0"
   },
   "devDependencies": {
-    "dotenv": "^18.0.8",
+    "dotenv": "^18.0.10",
     "dotenv-cli": "^11.0.0",
-    "release-it": "^21.1.1"
+    "release-it": "^21.2.0"
   }
 }
